@@ -1,0 +1,13 @@
+   - http uprage (servlet point of view) 
+       + http upgrade wiki http://en.wikipedia.org/wiki/HTTP/1.1_Upgrade_header
+       + java api https://weblogs.java.net/blog/swchan2/archive/2013/05/07/protocol-upgrade-servlet-31-example
+   - websocket overview
+       + general
+               https://ru.wikipedia.org/wiki/WebSocket  
+       + javascript
+               http://learn.javascript.ru/websockets           
+       + java
+             - http://www.oracle.com/technetwork/articles/java/jsr356-1937161.html
+             - http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
+             - http://syntx.io/using-websockets-in-java-using-spring-4/
+             - https://github.com/rstoyanchev/spring-websocket-portfolio
