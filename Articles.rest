@@ -3,7 +3,9 @@
        + java api https://weblogs.java.net/blog/swchan2/archive/2013/05/07/protocol-upgrade-servlet-31-example
    - websocket overview
        + general
-               https://ru.wikipedia.org/wiki/WebSocket  
+                - https://ru.wikipedia.org/wiki/WebSocket  
+                - http://habrahabr.ru/post/187822/
+                - http://habrahabr.ru/post/79038/
        + javascript
                - http://learn.javascript.ru/websockets           
                - http://truongtx.me/2014/06/07/simple-chat-application-using-sockjs/
