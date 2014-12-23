@@ -18,4 +18,5 @@
            -  http://spring.io/guides/gs/messaging-stomp-websocket/
            - http://syntx.io/using-websockets-in-java-using-spring-4/
            - http://www.concretepage.com/spring-4/spring-4-websocket-sockjs-stomp-tomcat-example
+           - https://gerrydevstory.com/2014/03/04/spring-4-websocket-stock-ticker-example/
             
