@@ -10,6 +10,10 @@
                - http://learn.javascript.ru/websockets           
                - http://truongtx.me/2014/06/07/simple-chat-application-using-sockjs/
                - http://jmesnil.net/stomp-websocket/doc/
+       + socks and stomp
+               - http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
+       + message-broker
+               - http://msdn.microsoft.com/en-us/library/ff648849.aspx
        + java
              - http://www.oracle.com/technetwork/articles/java/jsr356-1937161.html
              - http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
@@ -20,4 +24,5 @@
            - http://syntx.io/using-websockets-in-java-using-spring-4/
            - http://www.concretepage.com/spring-4/spring-4-websocket-sockjs-stomp-tomcat-example
            - https://gerrydevstory.com/2014/03/04/spring-4-websocket-stock-ticker-example/
-            
+     + the main
+           - http://assets.spring.io/wp/WebSocketBlogPost.html           
