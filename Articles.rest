@@ -9,6 +9,7 @@
        + javascript
                - http://learn.javascript.ru/websockets           
                - http://truongtx.me/2014/06/07/simple-chat-application-using-sockjs/
+               - http://jmesnil.net/stomp-websocket/doc/
        + java
              - http://www.oracle.com/technetwork/articles/java/jsr356-1937161.html
              - http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
