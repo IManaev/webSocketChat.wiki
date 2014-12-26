@@ -27,3 +27,4 @@
      + the main examples
            - http://assets.spring.io/wp/WebSocketBlogPost.html
            - https://github.com/salmar/spring-websocket-chat
+           - https://github.com/rwinch/spring-websocket-portfolio
