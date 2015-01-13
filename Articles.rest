@@ -18,6 +18,7 @@
              - http://www.oracle.com/technetwork/articles/java/jsr356-1937161.html
              - http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
              - https://github.com/rstoyanchev/spring-websocket-portfolio
+             - http://stackoverflow.com/questions/26452903/javax-websocket-client-simple-example
    - spring 
            - http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#websocket-fallback-sockjs-client
            -  http://spring.io/guides/gs/messaging-stomp-websocket/
